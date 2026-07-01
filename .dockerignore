@@ -1,0 +1,15 @@
+node_modules
+frontend/node_modules
+frontend/dist
+.git
+.dockerignore
+Dockerfile
+docker-compose.yml
+rpg_genre_filtered_1782924051295.png
+cyberpunk_details_modal_1782924069169.png
+main_grid_1782923467515.png
+filtered_deals_1782923482978.png
+search_hotline_1782923500462.png
+steam_deals_tracker_demo_1782923451714.webp
+steam_details_and_genres_demo_1782923994899.webp
+*.md
