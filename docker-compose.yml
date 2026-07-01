@@ -7,7 +7,7 @@ services:
       dockerfile: Dockerfile
     container_name: steam-deals-tracker
     ports:
-      - "5000:5000"
+      - "5005:5000"
     restart: always
     environment:
       - PORT=5000
